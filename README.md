@@ -115,11 +115,19 @@ Tested temperature, humidity and light sensor messages using the publish-subscri
 
 ### 9. Screenshots
 
-The practical implementation screenshots are maintained in the screenshots folder.
+The following screenshots demonstrate the MQTT publish-subscribe experiments.
 
-1. Temperature publish and receive.
-2. Humidity publish and receive.
-3. Light publish and receive.
+**Temperature Sensor**
+
+![Temperature MQTT Test](screenshots/01-temperature-publish-receive.png)
+
+**Humidity Sensor**
+
+![Humidity MQTT Test](screenshots/02-humidity-publish-receive.png)
+
+**Light Sensor**
+
+![Light MQTT Test](screenshots/03-light-publish-receive.png)
 
 ### 10. Future Work
 
